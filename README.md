@@ -71,11 +71,13 @@ I am an **18-year-old developer and CTO at [Vedonyx](https://www.vedonyx.com/)**
 
 </details>
 
-### Co-authored upstream commits [3 additional]
+### Co-authored upstream commits [4 additional]
 
 1. [OpenClaw: localize the Security settings heading](https://github.com/openclaw/openclaw/commit/8618ce35896c66f93523211706ad9ee314273573) — proposed the original fix in [PR #153718](https://github.com/openclaw/openclaw/pull/153718). Maintainers merged replacement [PR #191143](https://github.com/openclaw/openclaw/pull/191143) with co-author credit, making the heading follow language changes while preserving help-text fallbacks.
 2. [OpenClaw: handle Windows paths in repository checks](https://github.com/openclaw/openclaw/commit/c9569e415c92416497f25d2352dac69282a852b2) — proposed the original fix in [PR #168956](https://github.com/openclaw/openclaw/pull/168956). Maintainers independently implemented and merged replacement [PR #190069](https://github.com/openclaw/openclaw/pull/190069) with co-author credit, correcting Windows path handling in SQLite and changelog checks.
 3. [XlsxWriter: speed up object positioning on uniform-height sheets](https://github.com/jmcnamara/XlsxWriter/commit/a039e83dacf1631d6d19b59f4217c79db8f76160) — reported and benchmarked [issue #1210](https://github.com/jmcnamara/XlsxWriter/issues/1210), then submitted [PR #1211](https://github.com/jmcnamara/XlsxWriter/pull/1211). The maintainer landed a simpler implementation directly on `main` with co-author credit; the PR itself was closed without merging.
+
+4. [Redux Toolkit: merge large sorted entity batches](https://github.com/reduxjs/redux-toolkit/pull/5713) — proposed the original sort-and-merge optimization in [PR #5695](https://github.com/reduxjs/redux-toolkit/pull/5695), which the maintainer ported upstream with [co-author credit](https://github.com/reduxjs/redux-toolkit/commit/7b3117f). Sorting incoming entities once and merging avoids repeated array shifts; the maintainer measured **7.32× faster large-batch insertion** (366 ms → 50 ms for 45,000 additions sorting before 45,000 existing entities; Node 26 production bundles). Batches sorting last showed little change (63.2 ms → 61.6 ms).
 
 ## Engineering focus
 
