@@ -41,7 +41,7 @@ I am an **18-year-old developer and CTO at [Vedonyx](https://www.vedonyx.com/)**
 
 ## Open-source contributions
 
-### Merged pull requests [31]
+### Merged pull requests [30]
 
 1. [Hindsight: count shared source tokens once per recall](https://github.com/vectorize-io/hindsight/pull/6405) — reported and benchmarked [#6329](https://github.com/vectorize-io/hindsight/issues/6329) and supplied the original [patch](https://github.com/harshitgupta31415/hindsight/commit/929aabdcfa54bd3fd93227a93e64df8132ceb289). The merged fix reuses token counts across observations and skips counting when the budget is unlimited. The maintainer measured **8.42× faster source selection** (6.40 ms → 0.76 ms across 100 observations sharing 100 sources, with a 256-token budget per observation), preserving the selected facts, their order, and the truncation flag.
 2. [Hindsight: narrow scoped entity reads before counting mentions](https://github.com/vectorize-io/hindsight/pull/6410) — reported and benchmarked [#6330](https://github.com/vectorize-io/hindsight/issues/6330), credited by the maintainer in the merged PR. The shared visibility query now reads the requested entities' mentions when below a cap, retaining the broad-query fallback. The maintainer's benchmark measured about **10× faster narrow name searches** (585 ms → 58 ms; 300,000 memories, 20,000 entities), with the same rows and counts.
@@ -55,7 +55,7 @@ I am an **18-year-old developer and CTO at [Vedonyx](https://www.vedonyx.com/)**
 10. [Babel: speed up MO file writing](https://github.com/python-babel/babel/pull/1376) — used bytearray buffers to avoid repeated string-table copying, with byte-for-byte output and error compatibility checks.
 
 <details>
-<summary>Show 12 more merges (11–22)</summary>
+<summary>Show 11 more merges (11–21)</summary>
 
 11. [tomlkit: speed up array appends](https://github.com/python-poetry/tomlkit/pull/666) — avoided rebuilding the full index on normal array appends, preserving formatting behavior and compatibility fallbacks, with regression coverage.
 12. [fsspec: speed up TAR file listing](https://github.com/fsspec/filesystem_spec/pull/2304) — avoided repeated directory-cache scans, with up to **221.795× faster warm TAR listings** in Django-source benchmarks (476.572 ms → 2.149 ms), plus compatibility fallbacks and regression tests.
@@ -68,7 +68,6 @@ I am an **18-year-old developer and CTO at [Vedonyx](https://www.vedonyx.com/)**
 19. [OpenClaw: clarify replies to buttonless question prompts](https://github.com/openclaw/openclaw/pull/137978) — replaced tap-only guidance with instructions that also work in text-only channels.
 20. [OpenClaw: correct node-approval command examples](https://github.com/openclaw/openclaw/pull/153716) — merged documentation fix.
 21. [Kubernetes: update the gRPC dependency](https://github.com/kubernetes/kubernetes/pull/141976) — merged upstream contribution.
-22. [Up For Grabs: list beginner tasks for 15 Bloodstride Labs projects](https://github.com/up-for-grabs/up-for-grabs.net/pull/6890) — added 15 project entries linking directly to their good first issue queues in the [merged commit](https://github.com/up-for-grabs/up-for-grabs.net/commit/15356974648cdb471a91cc6558cb23ec0f9bea37).
 
 </details>
 
