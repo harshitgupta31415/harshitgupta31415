@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-header.svg" width="100%" alt="Harshit Gupta — software developer and competitive programmer" />
 
-### 18-year-old full-stack developer building reliable systems · Codeforces Expert · 451 problems solved
+### 18-year-old full-stack developer building reliable systems · Codeforces Expert
 
 [LinkedIn](https://www.linkedin.com/in/harshit-gupta--) · [Unstop](https://unstop.com/u/harshgup9009) · [Email](mailto:harshitgupta3.1415@gmail.com) · [LeetCode](https://leetcode.com/u/harshitgupta314/) · [Codeforces](https://codeforces.com/profile/HarshitGupta314)
 
@@ -84,7 +84,7 @@ I am an **18-year-old developer and CTO at [Vedonyx](https://www.vedonyx.com/)**
 - **Product engineering:** accessible interfaces, typed APIs, authentication, persistence, and responsive interaction.
 - **Backend systems:** Python services, PostgreSQL, migrations, validation, authorization, and failure-safe workflows.
 - **Delivery:** automated tests, GitHub Actions, containers, Vercel, Cloud Run, and Kubernetes.
-- **Problem solving** · **451 problems solved**, including 392 on LeetCode and 59 on Codeforces. Codeforces Expert with a rating of 1777. [LeetCode](https://leetcode.com/u/harshitgupta314/) · [Codeforces](https://codeforces.com/profile/HarshitGupta314)
+- **Problem solving** · **413 problems solved on LeetCode** (Dec 30, 2026) and **64 on Codeforces** (Jan 1, 2027). Codeforces Expert with a rating of 1777. [LeetCode](https://leetcode.com/u/harshitgupta314/) · [Codeforces](https://codeforces.com/profile/HarshitGupta314)
 
 ## Competitive programming
 
